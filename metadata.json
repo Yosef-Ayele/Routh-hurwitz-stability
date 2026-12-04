@@ -1,0 +1,5 @@
+{
+  "name": "Routh-Hurwitz Stability Evaluator",
+  "description": "Studio-grade control systems laboratory for exact symbolic Routh-Hurwitz stability analysis, degenerate case resolution, and complex s-plane pole-zero verification.",
+  "requestFramePermissions": []
+}
